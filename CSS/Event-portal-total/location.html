@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Nearby Events</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+
+    <h2 style="color: red;">
+        City Events
+    </h2>
+
+    <ul class="nav-links">
+
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+
+        <li>
+            <a href="events.html">Events</a>
+        </li>
+
+        <li>
+            <a href="register.html">Register</a>
+        </li>
+
+        <li>
+            <a href="feedback.html">Feedback</a>
+        </li>
+
+        <li>
+            <a href="media.html">Media</a>
+        </li>
+
+        <li>
+            <a href="location.html">Location</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- Header -->
+<header id="mainHeader">
+
+    <h1>
+        Find Nearby Events
+    </h1>
+
+    <p>
+        Locate nearby community events
+        using your current location.
+    </p>
+
+</header>
+
+<!-- Location Section -->
+<section class="location-section">
+
+    <button onclick="findLocation()">
+
+        Find Nearby Events
+
+    </button>
+
+    <p id="locationStatus"></p>
+
+    <div id="locationOutput"></div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    Community Event Portal
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

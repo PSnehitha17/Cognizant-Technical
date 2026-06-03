@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Shadows and Opacity</title>
+
+    <link rel="stylesheet"
+          href="bootstrap/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container py-5">
+
+        <h1 class="text-center mb-5">
+            Community Event Highlights
+        </h1>
+
+        <div class="card-box shadow-sm mb-4">
+
+            <h2>
+                Small Shadow Box
+            </h2>
+
+            <p>
+                This card uses Bootstrap small shadow utility.
+            </p>
+
+        </div>
+
+        <div class="card-box shadow mb-4">
+
+            <h2>
+                Medium Shadow Box
+            </h2>
+
+            <p>
+                This card uses the default Bootstrap shadow utility.
+            </p>
+
+        </div>
+
+        <div class="card-box shadow-lg mb-5">
+
+            <h2>
+                Large Shadow Box
+            </h2>
+
+            <p>
+                This card uses large shadow utility for emphasis.
+            </p>
+
+        </div>
+
+        <div class="text-center">
+
+            <img src="images/event.jpg"
+                 alt="Community Event"
+                 class="event-image opacity-75">
+
+        </div>
+
+        <div class="text-center mt-4">
+
+            <button class="btn btn-dark"
+                    onclick="showMessage()">
+
+                Show Update
+
+            </button>
+
+        </div>
+
+        <p id="messageBox"
+           class="text-center fw-bold text-success mt-3"></p>
+
+    </div>
+
+    <script>
+
+        function showMessage(){
+
+            document.getElementById("messageBox").innerHTML =
+            "Shadow and opacity utilities applied successfully";
+
+        }
+
+    </script>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

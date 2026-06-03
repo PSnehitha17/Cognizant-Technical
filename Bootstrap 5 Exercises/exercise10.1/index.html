@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Display Utilities</title>
+
+    <link rel="stylesheet"
+          href="bootstrap/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container py-5">
+
+        <h1 class="text-center mb-5">
+            Community Display Utilities
+        </h1>
+
+        <div class="desktop-box d-none d-md-block mb-4">
+
+            This box is visible on tablet and desktop screens.
+
+        </div>
+
+        <div class="mobile-box d-block d-md-none mb-4">
+
+            This box is visible only on mobile screens.
+
+        </div>
+
+        <div class="flex-box d-md-flex justify-content-between">
+
+            <div class="flex-item">
+
+                Music Event
+
+            </div>
+
+            <div class="flex-item">
+
+                Sports Camp
+
+            </div>
+
+            <div class="flex-item">
+
+                Food Festival
+
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+
+            <button class="btn btn-primary"
+                    onclick="showDisplayMessage()">
+
+                Show Message
+
+            </button>
+
+        </div>
+
+        <p id="messageBox"
+           class="text-center fw-bold text-success mt-3"></p>
+
+    </div>
+
+    <script>
+
+        function showDisplayMessage(){
+
+            document.getElementById("messageBox").innerHTML =
+            "Display utility classes applied successfully";
+
+        }
+
+    </script>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

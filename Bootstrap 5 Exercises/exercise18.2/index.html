@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 18.2 - Accordion</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="container-fluid bg-dark text-white text-center p-4">
+    <h2>Bootstrap Accordion Example</h2>
+</div>
+
+<!-- CONTENT -->
+<div class="container mt-5">
+
+    <div class="accordion" id="myAccordion">
+
+        <!-- Item 1 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+
+                <button class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#item1">
+
+                    What is Bootstrap?
+                </button>
+
+            </h2>
+
+            <div id="item1"
+                 class="accordion-collapse collapse show"
+                 data-bs-parent="#myAccordion">
+
+                <div class="accordion-body">
+                    Bootstrap is a popular CSS framework used for building responsive websites quickly.
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+
+                <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#item2">
+
+                    Why use Bootstrap?
+                </button>
+
+            </h2>
+
+            <div id="item2"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#myAccordion">
+
+                <div class="accordion-body">
+                    It provides ready-made UI components like buttons, grids, cards, and forms.
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+
+                <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#item3">
+
+                    Is Bootstrap responsive?
+                </button>
+
+            </h2>
+
+            <div id="item3"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#myAccordion">
+
+                <div class="accordion-body">
+                    Yes, Bootstrap is fully responsive and works on mobile, tablet, and desktop.
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

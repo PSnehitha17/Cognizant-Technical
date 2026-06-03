@@ -1,0 +1,9 @@
+body {
+    background-color: #f5f7fb;
+}
+
+/* To prevent content hiding behind fixed navbar/footer */
+.content-area {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}

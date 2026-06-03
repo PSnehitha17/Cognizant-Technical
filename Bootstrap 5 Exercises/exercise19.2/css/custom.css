@@ -1,0 +1,54 @@
+:root {
+  --bs-primary: #0d6efd;
+  --bs-success: #198754;
+  --bs-danger: #dc3545;
+  --bs-warning: #ffc107;
+
+  --bs-body-bg: #eef2f7;
+  --bs-body-color: #212529;
+
+  --bs-border-radius: 0.8rem;
+}
+
+/* Global styles */
+body {
+  background-color: #eef2f7;
+  font-family: Arial, sans-serif;
+  color: #212529;
+}
+
+/* Button customization (Bootstrap override effect) */
+.btn {
+  border-radius: 0.8rem;
+}
+
+/* Primary button */
+.btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+/* Success button */
+.btn-success {
+  background-color: #198754;
+  border-color: #198754;
+}
+
+/* Danger button */
+.btn-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+/* Warning button */
+.btn-warning {
+  background-color: #ffc107;
+  border-color: #ffc107;
+  color: #000;
+}
+
+/* Optional card styling */
+.card {
+  border-radius: 0.8rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}

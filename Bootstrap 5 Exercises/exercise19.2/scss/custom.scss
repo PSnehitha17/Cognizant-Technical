@@ -1,0 +1,19 @@
+// ===== CUSTOM THEME VARIABLES =====
+$primary: #0d6efd;
+$success: #198754;
+$danger: #dc3545;
+$warning: #ffc107;
+
+// Typography
+$font-family-sans-serif: "Arial", sans-serif;
+$body-bg: #eef2f7;
+$body-color: #212529;
+
+// Border radius
+$border-radius: 0.8rem;
+
+// Spacing
+$spacer: 1rem;
+
+// Import Bootstrap
+@import "../node_modules/bootstrap/scss/bootstrap";

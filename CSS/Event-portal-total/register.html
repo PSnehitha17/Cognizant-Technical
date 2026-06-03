@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Event Registration</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+
+    <h2 style="color: red;">
+        City Events
+    </h2>
+
+    <ul class="nav-links">
+
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+
+        <li>
+            <a href="events.html">Events</a>
+        </li>
+
+        <li>
+            <a href="register.html">Register</a>
+        </li>
+
+        <li>
+            <a href="feedback.html">Feedback</a>
+        </li>
+
+        <li>
+            <a href="media.html">Media</a>
+        </li>
+
+        <li>
+            <a href="location.html">Location</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- Header -->
+<header id="mainHeader">
+
+    <h1>
+        Event Registration
+    </h1>
+
+    <p>
+        Register for your favorite community events.
+    </p>
+
+</header>
+
+<!-- Registration Form -->
+<form>
+
+    <input type="text"
+           id="name"
+           placeholder="Enter your name"
+           required
+           autofocus>
+
+    <input type="email"
+           id="email"
+           placeholder="Enter your email"
+           required>
+
+    <input type="date"
+           id="date"
+           required>
+
+    <select id="eventType"
+            onchange="savePreference()"
+            required>
+
+        <option value="">
+            Select Event
+        </option>
+
+        <option value="Music Festival">
+            Music Festival
+        </option>
+
+        <option value="Sports Meet">
+            Sports Meet
+        </option>
+
+        <option value="Tech Conference">
+            Tech Conference
+        </option>
+
+        <option value="Dance Program">
+            Dance Program
+        </option>
+
+        <option value="Food Carnival">
+            Food Carnival
+        </option>
+
+        <option value="Cultural Fest">
+            Cultural Fest
+        </option>
+
+    </select>
+
+    <textarea id="message"
+              placeholder="Enter your message"
+              required></textarea>
+
+    <button type="button"
+            onclick="submitRegistration()">
+
+        Register
+
+    </button>
+
+    <output id="result"></output>
+
+    <button type="button"
+            onclick="clearPreferences()">
+
+        Clear Preferences
+
+    </button>
+
+</form>
+
+<!-- Footer -->
+<footer>
+
+    Community Event Portal
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

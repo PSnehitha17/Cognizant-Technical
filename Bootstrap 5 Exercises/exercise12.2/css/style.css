@@ -1,0 +1,12 @@
+body {
+    background-color: #f4f6f9;
+}
+
+.pricing-card {
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.pricing-card:hover {
+    transform: scale(1.05);
+}

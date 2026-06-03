@@ -1,0 +1,22 @@
+body {
+    background-color: #f5f7fb;
+}
+
+/* Gradient Header */
+.gradient-header {
+    background: linear-gradient(45deg, #0d6efd, #6610f2);
+}
+
+/* Feature box hover effect */
+.feature-box {
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+}
+
+/* Second gradient section */
+.gradient-box {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+}

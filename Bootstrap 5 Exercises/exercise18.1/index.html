@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 18.1 - Bootstrap Modal</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="container-fluid bg-primary text-white text-center p-4">
+    <h2>Bootstrap Modal Popup</h2>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container text-center mt-5">
+
+    <h4>Click the button to open modal</h4>
+
+    <!-- Trigger Button -->
+    <button class="btn btn-success mt-3"
+            data-bs-toggle="modal"
+            data-bs-target="#demoModal">
+        Open Modal
+    </button>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal fade" id="demoModal" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <!-- Header -->
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title">Login Message</h5>
+                <button type="button" class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body text-center">
+                <p>Welcome! This is a Bootstrap modal popup</p>
+
+                <input type="text" class="form-control mb-2" placeholder="Username">
+                <input type="password" class="form-control" placeholder="Password">
+            </div>
+
+            <!-- Footer -->
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-bs-dismiss="modal">
+                    Close
+                </button>
+
+                <button class="btn btn-primary">
+                    Login
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

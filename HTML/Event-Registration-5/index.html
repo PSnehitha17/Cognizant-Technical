@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <form id="eventForm">
+
+            <h2>Event Registration</h2>
+
+            <input type="text" id="name" placeholder="Enter full name" required autofocus>
+
+            <input type="email" id="email" placeholder="Enter email address" required>
+
+            <input type="date" id="date" required>
+
+            <select id="eventType" required>
+                <option value="">Select event type</option>
+                <option value="Music">Music</option>
+                <option value="Sports">Sports</option>
+                <option value="Tech">Tech</option>
+                <option value="Cultural">Cultural</option>
+            </select>
+
+            <textarea id="message" placeholder="Write your message" required></textarea>
+
+            <button type="submit">Register</button>
+
+            <output id="result"></output>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

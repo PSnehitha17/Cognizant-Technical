@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Event Details</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            EventPortal
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="events.html">Events</a>
+            </li>
+
+            <li>
+                <a href="register.html">Register</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- DETAILS SECTION -->
+
+    <section class="details-section">
+
+        <div class="details-card">
+
+            <div
+                class="details-image"
+                id="detailsImage"
+            >
+            </div>
+
+            <div class="details-content">
+
+                <h1 id="detailsName">
+                    Event Name
+                </h1>
+
+                <p id="detailsCategory">
+                    Category
+                </p>
+
+                <p id="detailsDate">
+                    Date
+                </p>
+
+                <p id="detailsSeats">
+                    Seats
+                </p>
+
+                <p class="details-description">
+
+                    Join this exciting community event and
+                    connect with people who share similar
+                    interests. Learn, network, and enjoy
+                    an amazing experience with participants
+                    from different backgrounds.
+
+                </p>
+
+                <div class="details-buttons">
+
+                    <button
+                        class="back-btn"
+                        onclick="goBack()"
+                    >
+                        Back
+                    </button>
+
+                    <button
+                        class="register-btn-large"
+                        onclick="goRegister()"
+                    >
+                        Register Now
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

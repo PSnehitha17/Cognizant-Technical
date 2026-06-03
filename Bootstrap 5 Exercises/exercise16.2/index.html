@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 16.2 - Positioning UI</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="container-fluid bg-dark text-white text-center p-4">
+    <h2>Bootstrap Positioning & Badges</h2>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container mt-5">
+
+    <div class="row g-4">
+
+        <!-- Notification Card -->
+        <div class="col-md-4">
+
+            <div class="card position-relative shadow p-3 text-center">
+
+                <!-- Badge (top-right corner) -->
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                    5
+                </span>
+
+                <h5>Messages</h5>
+                <p>You have new messages.</p>
+
+                <button class="btn btn-primary btn-sm">View</button>
+
+            </div>
+        </div>
+
+        <!-- Notification Card 2 -->
+        <div class="col-md-4">
+
+            <div class="card position-relative shadow p-3 text-center">
+
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">
+                    3
+                </span>
+
+                <h5>Notifications</h5>
+                <p>System alerts available.</p>
+
+                <button class="btn btn-success btn-sm">Check</button>
+
+            </div>
+        </div>
+
+        <!-- Notification Card 3 -->
+        <div class="col-md-4">
+
+            <div class="card position-relative shadow p-3 text-center">
+
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning text-dark">
+                    8
+                </span>
+
+                <h5>Tasks</h5>
+                <p>Pending tasks in your list.</p>
+
+                <button class="btn btn-warning btn-sm">Open</button>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FLOATING BUTTON (BOTTOM RIGHT) -->
+<button class="btn btn-danger rounded-circle position-fixed bottom-0 end-0 m-4 shadow">
+    ↑
+</button>
+
+<!-- FOOTER -->
+<div class="container-fluid bg-dark text-white text-center p-3 mt-5">
+    <p class="mb-0">Bootstrap Positioning Example</p>
+</div>
+
+</body>
+</html>

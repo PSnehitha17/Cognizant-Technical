@@ -1,0 +1,39 @@
+body{
+    background-color:#eef2f7;
+    font-family:Arial, sans-serif;
+}
+
+.announcement-box{
+    padding:25px;
+    border-radius:10px;
+    margin-bottom:25px;
+}
+
+.bg-custom-one{
+    background-color:#264653;
+    color:white;
+}
+
+.bg-custom-two{
+    background-color:#d8f3dc;
+}
+
+.bg-custom-three{
+    background-color:#ffd6a5;
+}
+
+.heading-one{
+    color:#ffb703;
+}
+
+.heading-two{
+    color:#1d3557;
+}
+
+.heading-three{
+    color:#c1121f;
+}
+
+.text-style{
+    color:#2d6a4f;
+}

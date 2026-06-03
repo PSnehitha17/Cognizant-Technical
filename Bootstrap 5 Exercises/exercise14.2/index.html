@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 14.2 - Responsive Sidebar</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- TOP NAV -->
+<div class="container-fluid bg-dark text-white p-3 text-center">
+    <h4>Responsive Dashboard</h4>
+</div>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- SIDEBAR (hidden on small screens) -->
+        <div class="col-md-3 col-lg-2 d-none d-md-block bg-primary text-white min-vh-100 p-3">
+
+            <h5>Sidebar</h5>
+            <ul class="list-unstyled">
+                <li>🏠 Home</li>
+                <li>📊 Dashboard</li>
+                <li>⚙ Settings</li>
+                <li>📁 Files</li>
+            </ul>
+
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="col-12 col-md-9 col-lg-10 p-4">
+
+            <h3>Main Content Area</h3>
+            <p>
+                This sidebar is visible only on <b>tablet (md)</b> and larger screens.
+                On mobile it is hidden using Bootstrap display utilities.
+            </p>
+
+            <!-- CARDS -->
+            <div class="row g-3 mt-3">
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-3 bg-light border rounded">
+                        Card 1
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-3 bg-light border rounded">
+                        Card 2
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-3 bg-light border rounded">
+                        Card 3
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

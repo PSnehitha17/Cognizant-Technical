@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Borders and Rounded Corners</title>
+
+    <link rel="stylesheet"
+          href="bootstrap/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container py-5 text-center">
+
+        <h1 class="mb-5">
+            Community Member Profile
+        </h1>
+
+        <img src="images/profile.jpg"
+             alt="Profile Image"
+             class="rounded-circle border border-primary profile-image mb-4">
+
+        <div class="info-box border border-success rounded p-4">
+
+            <h2>
+                shiva
+            </h2>
+
+            <p>
+                Volunteer coordinator for local community events and activities.
+            </p>
+
+            <button class="btn btn-primary mt-3"
+                    onclick="showProfileMessage()">
+
+                View Profile
+
+            </button>
+
+        </div>
+
+        <p id="messageBox"
+           class="fw-bold text-success mt-4"></p>
+
+    </div>
+
+    <script>
+
+        function showProfileMessage(){
+
+            document.getElementById("messageBox").innerHTML =
+            "Profile details loaded successfully";
+
+        }
+
+    </script>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

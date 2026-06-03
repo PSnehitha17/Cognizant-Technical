@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Event Feedback</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+
+    <h2 style="color: red;">
+        City Events
+    </h2>
+
+    <ul class="nav-links">
+
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+
+        <li>
+            <a href="events.html">Events</a>
+        </li>
+
+        <li>
+            <a href="register.html">Register</a>
+        </li>
+
+        <li>
+            <a href="feedback.html">Feedback</a>
+        </li>
+
+        <li>
+            <a href="media.html">Media</a>
+        </li>
+
+        <li>
+            <a href="location.html">Location</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- Header -->
+<header id="mainHeader">
+
+    <h1>
+        Event Feedback
+    </h1>
+
+    <p>
+        Share your experience and feedback
+        about community events.
+    </p>
+
+</header>
+
+<!-- Feedback Form -->
+<form>
+
+    <input type="text"
+           id="phone"
+           placeholder="Enter phone number"
+           onblur="validatePhone()">
+
+    <p id="phoneMsg"></p>
+
+    <select id="eventSelect"
+            onchange="showFee()">
+
+        <option value="">
+            Select Event
+        </option>
+
+        <option value="100">
+            Music Festival - ₹100
+        </option>
+
+        <option value="200">
+            Sports Meet - ₹200
+        </option>
+
+        <option value="150">
+            Tech Conference - ₹150
+        </option>
+
+        <option value="120">
+            Dance Program - ₹120
+        </option>
+
+        <option value="180">
+            Food Carnival - ₹180
+        </option>
+
+        <option value="130">
+            Cultural Fest - ₹130
+        </option>
+
+    </select>
+
+    <p id="feeDisplay"></p>
+
+    <!-- Double Click Image -->
+    <img src="https://picsum.photos/300/200"
+         id="eventImage"
+         class="gallery-img"
+         ondblclick="enlargeImage()"
+         alt="Community Event">
+
+    <textarea id="feedbackText"
+              placeholder="Enter feedback"
+              onkeyup="countCharacters()"></textarea>
+
+    <p id="charCount">
+        0 characters
+    </p>
+
+    <button type="button"
+            onclick="submitFeedback()">
+
+        Submit Feedback
+
+    </button>
+
+    <p id="feedbackMsg"></p>
+
+</form>
+
+<!-- Footer -->
+<footer>
+
+    Community Event Portal
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

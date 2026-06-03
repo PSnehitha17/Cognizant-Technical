@@ -1,0 +1,33 @@
+body{
+    background-color:#eef2f7;
+    font-family:Arial, sans-serif;
+}
+
+.desktop-box{
+    background-color:#1d3557;
+    color:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.mobile-box{
+    background-color:#2a9d8f;
+    color:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.flex-box{
+    gap:20px;
+}
+
+.flex-item{
+    background-color:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    flex:1;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}

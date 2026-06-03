@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 15.2 - Shadows & Rounded Pill</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="container-fluid bg-dark text-white text-center p-4">
+    <h2>Bootstrap Shadows & Cards</h2>
+</div>
+
+<!-- CONTENT -->
+<div class="container mt-5">
+
+    <div class="row g-4 justify-content-center">
+
+        <!-- Card 1 -->
+        <div class="col-md-4">
+            <div class="card shadow p-3 text-center">
+                <h5>Normal Shadow</h5>
+                <p>This card uses basic shadow class.</p>
+                <button class="btn btn-primary btn-sm rounded-pill">
+                    Button
+                </button>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4">
+            <div class="card shadow-lg p-3 text-center">
+                <h5>Large Shadow</h5>
+                <p>This card uses shadow-lg for stronger effect.</p>
+                <button class="btn btn-success btn-sm rounded-pill">
+                    Button
+                </button>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+            <div class="card shadow p-3 text-center border-0">
+                <h5>Rounded Pill Buttons</h5>
+                <p>Buttons are fully rounded using rounded-pill.</p>
+
+                <button class="btn btn-danger btn-sm rounded-pill m-1">
+                    Delete
+                </button>
+
+                <button class="btn btn-warning btn-sm rounded-pill m-1">
+                    Edit
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="container-fluid bg-dark text-white text-center p-3 mt-5">
+    <p class="mb-0">Bootstrap Shadows Example</p>
+</div>
+
+</body>
+</html>

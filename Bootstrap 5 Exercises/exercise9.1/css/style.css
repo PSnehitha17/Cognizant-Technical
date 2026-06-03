@@ -1,0 +1,17 @@
+body{
+    background-color:#f1f5f9;
+    font-family:Arial, sans-serif;
+}
+
+.profile-image{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+}
+
+.info-box{
+    background-color:white;
+    max-width:500px;
+    margin:auto;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}

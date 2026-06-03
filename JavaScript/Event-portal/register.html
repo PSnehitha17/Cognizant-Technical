@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script
+        src="https://code.jquery.com/jquery-3.7.1.min.js">
+    </script>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            EventPortal
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="events.html">Events</a>
+            </li>
+
+            <li>
+                <a href="register.html">Register</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- REGISTER SECTION -->
+
+    <section class="register-page">
+
+        <div class="register-container">
+
+            <div class="register-left">
+
+                <h1>Join Community Events</h1>
+
+                <p>
+                    Register now and become part of exciting
+                    workshops, music nights, technology meetups,
+                    and networking events.
+                </p>
+
+                <img
+                    src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1200&auto=format&fit=crop"
+                    alt="event"
+                >
+
+            </div>
+
+            <div class="register-right">
+
+                <h2>Event Registration</h2>
+
+                <form id="registerForm">
+
+                    <input
+                        type="text"
+                        name="username"
+                        placeholder="Enter Your Name"
+                    >
+
+                    <small id="nameError"></small>
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Enter Your Email"
+                    >
+
+                    <small id="emailError"></small>
+
+                    <select
+                        name="selectedEvent"
+                        id="eventSelect"
+                    >
+
+                        <option value="">
+                            Select Event
+                        </option>
+
+                    </select>
+
+                    <small id="eventError"></small>
+
+                    <button
+                        type="submit"
+                        id="registerBtn"
+                    >
+                        Submit Registration
+                    </button>
+
+                </form>
+
+                <div
+                    id="loadingSpinner"
+                    class="spinner hidden"
+                >
+                </div>
+
+                <p id="formMessage"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

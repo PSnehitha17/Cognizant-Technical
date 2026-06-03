@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Text and Background Utilities</title>
+
+    <link rel="stylesheet"
+          href="bootstrap/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container py-5">
+
+        <h1 class="text-center mb-5">
+            Community Announcements
+        </h1>
+
+        <div class="announcement-box bg-custom-one">
+
+            <h2 class="heading-one">
+                Music Festival
+            </h2>
+
+            <p>
+                Live performances will begin from 6 PM onwards.
+            </p>
+
+        </div>
+
+        <div class="announcement-box bg-custom-two">
+
+            <h2 class="heading-two">
+                Sports Event
+            </h2>
+
+            <p class="text-style">
+                Registration is currently open for all participants.
+            </p>
+
+        </div>
+
+        <div class="announcement-box bg-custom-three">
+
+            <h2 class="heading-three">
+                Important Notice
+            </h2>
+
+            <p>
+                Event timings may change depending on weather conditions.
+            </p>
+
+        </div>
+
+        <button class="btn btn-dark mt-4"
+                onclick="showNotice()">
+
+            View Message
+
+        </button>
+
+        <p id="messageBox"
+           class="fw-bold mt-3"></p>
+
+    </div>
+
+    <script>
+
+        function showNotice(){
+
+            document.getElementById("messageBox").innerHTML =
+            "Community updates displayed successfully";
+
+        }
+
+    </script>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nearby Events</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+
+    <a class="navbar-brand" href="index.html">City Events</a>
+
+    <div class="navbar-nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="events.html">Events</a>
+        <a class="nav-link" href="register.html">Register</a>
+        <a class="nav-link" href="feedback.html">Feedback</a>
+        <a class="nav-link" href="media.html">Media</a>
+        <a class="nav-link active" href="location.html">Location</a>
+    </div>
+
+</nav>
+
+<div class="container py-5">
+
+    <div class="card shadow p-4 mx-auto text-center"
+         style="max-width: 500px;">
+
+        <h3 class="mb-4">Find Nearby Events</h3>
+
+        <button class="btn btn-primary w-100"
+                onclick="findLocation()">
+
+            Find Nearby Events
+
+        </button>
+
+        <p id="locationStatus"
+           class="mt-3 text-primary"></p>
+
+        <div id="locationOutput"
+             class="mt-3 text-success"></div>
+
+    </div>
+
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    Community Event Portal
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 10.2 - Nav Tabs & Pills</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container mt-5">
+
+    <h2 class="text-center mb-4">Bootstrap Nav Tabs & Pills</h2>
+
+    <!-- NAV TABS -->
+    <ul class="nav nav-tabs mb-3" id="myTab" role="tablist">
+
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="home-tab" data-bs-toggle="tab"
+                    data-bs-target="#home" type="button">
+                Home
+            </button>
+        </li>
+
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="profile-tab" data-bs-toggle="tab"
+                    data-bs-target="#profile" type="button">
+                Profile
+            </button>
+        </li>
+
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="contact-tab" data-bs-toggle="tab"
+                    data-bs-target="#contact" type="button">
+                Contact
+            </button>
+        </li>
+    </ul>
+
+    <!-- TAB CONTENT -->
+    <div class="tab-content p-3 border">
+
+        <div class="tab-pane fade show active" id="home">
+            <h4>Home Section</h4>
+            <p>This is the home tab content.</p>
+        </div>
+
+        <div class="tab-pane fade" id="profile">
+            <h4>Profile Section</h4>
+            <p>This is the profile tab content.</p>
+        </div>
+
+        <div class="tab-pane fade" id="contact">
+            <h4>Contact Section</h4>
+            <p>This is the contact tab content.</p>
+        </div>
+    </div>
+
+    <hr class="my-5">
+
+    <!-- NAV PILLS -->
+    <ul class="nav nav-pills justify-content-center" id="pillTab" role="tablist">
+
+        <li class="nav-item">
+            <button class="nav-link active" data-bs-toggle="pill"
+                    data-bs-target="#p-home" type="button">
+                Home Pill
+            </button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="pill"
+                    data-bs-target="#p-services" type="button">
+                Services
+            </button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="pill"
+                    data-bs-target="#p-about" type="button">
+                About
+            </button>
+        </li>
+    </ul>
+
+    <!-- PILL CONTENT -->
+    <div class="tab-content mt-3 p-3 border">
+
+        <div class="tab-pane fade show active" id="p-home">
+            <h4>Home Pill Content</h4>
+            <p>Welcome to the home pill section.</p>
+        </div>
+
+        <div class="tab-pane fade" id="p-services">
+            <h4>Services</h4>
+            <p>We provide web development services.</p>
+        </div>
+
+        <div class="tab-pane fade" id="p-about">
+            <h4>About Us</h4>
+            <p>This is about section content.</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

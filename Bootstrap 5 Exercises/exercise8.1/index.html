@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Spacing Utilities</title>
+
+    <link rel="stylesheet"
+          href="bootstrap/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container py-5">
+
+        <h1 class="text-center mb-5">
+            Community Activities
+        </h1>
+
+        <div class="activity-card p-4 mb-4">
+
+            <h2 class="mb-3">
+                Yoga Session
+            </h2>
+
+            <p class="mb-4">
+                Morning yoga sessions are conducted daily for residents.
+            </p>
+
+            <button class="btn btn-primary"
+                    onclick="showYogaMessage()">
+
+                Join Activity
+
+            </button>
+
+        </div>
+
+        <div class="activity-card p-5 mt-4">
+
+            <h2 class="mb-3">
+                Art Workshop
+            </h2>
+
+            <p class="mb-4">
+                Creative art and painting workshops for children and adults.
+            </p>
+
+            <button class="btn btn-dark"
+                    onclick="showArtMessage()">
+
+                Register Now
+
+            </button>
+
+        </div>
+
+        <p id="messageBox"
+           class="fw-bold text-success mt-4"></p>
+
+    </div>
+
+    <script>
+
+        function showYogaMessage(){
+
+            document.getElementById("messageBox").innerHTML =
+            "Yoga session joined successfully";
+
+        }
+
+        function showArtMessage(){
+
+            document.getElementById("messageBox").innerHTML =
+            "Art workshop registration completed";
+
+        }
+
+    </script>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

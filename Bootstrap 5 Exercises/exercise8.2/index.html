@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Sizing Utilities</title>
+
+    <link rel="stylesheet"
+          href="bootstrap/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container py-5">
+
+        <h1 class="text-center mb-5">
+            Community Program Sizes
+        </h1>
+
+        <div class="size-box w-25 mb-4">
+
+            Small Program Box
+
+        </div>
+
+        <div class="size-box w-50 mb-4">
+
+            Medium Program Box
+
+        </div>
+
+        <div class="size-box w-75 mb-4">
+
+            Large Program Box
+
+        </div>
+
+        <div class="size-box w-100 mb-4">
+
+            Full Width Program Box
+
+        </div>
+
+        <button class="btn btn-success mt-3"
+                onclick="showSizeMessage()">
+
+            Check Sizes
+
+        </button>
+
+        <p id="messageBox"
+           class="fw-bold text-primary mt-3"></p>
+
+    </div>
+
+    <script>
+
+        function showSizeMessage(){
+
+            document.getElementById("messageBox").innerHTML =
+            "Different width utilities are displayed successfully";
+
+        }
+
+    </script>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
